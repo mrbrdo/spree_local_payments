@@ -17,12 +17,12 @@ Gem::Specification.new do |s|
   s.homepage     = 'https://github.com/mrbrdo'
   s.license      = %q{MIT}
 
-  s.files        = `git ls-files`.split("\n")
+  s.files = Dir['{lib,app,config,db}/**/*'] + %w[LICENSE.md README.md]
   s.test_files   = `git ls-files -- spec/*`.split("\n")
   s.require_path = 'lib'
   s.requirements << 'none'
 
-  s.add_dependency 'spree_core', '>= 3.1.0', '< 6.0'
+  s.add_dependency 'spree_core', '>= 3.1.0', '< 7.0'
   s.add_dependency 'spree_extension'
 
   s.add_development_dependency 'capybara'
